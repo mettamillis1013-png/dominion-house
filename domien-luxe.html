@@ -573,212 +573,7 @@
   </div>
 
   <!-- LOGO SVG — dark textured style -->
-  <svg class="hero-logo" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" aria-label="Domien Luxe">
-    <defs>
-      <linearGradient id="hChrome" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%"   stop-color="#e0e0ee"/>
-        <stop offset="45%"  stop-color="#9898b0"/>
-        <stop offset="100%" stop-color="#d0d0e0"/>
-      </linearGradient>
-      <linearGradient id="hCream" x1="0%" y1="0%" x2="60%" y2="100%">
-        <stop offset="0%"   stop-color="#dcdce8"/>
-        <stop offset="50%"  stop-color="#b8b8cc"/>
-        <stop offset="100%" stop-color="#8888a0"/>
-      </linearGradient>
-      <linearGradient id="hPurple" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%"   stop-color="#5b21b6"/>
-        <stop offset="100%" stop-color="#7c3aed"/>
-      </linearGradient>
-      <linearGradient id="hPillarL" x1="0%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%"   stop-color="#7c3aed"/>
-        <stop offset="100%" stop-color="#2d0f5e"/>
-      </linearGradient>
-      <linearGradient id="hPillarR" x1="0%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%"   stop-color="#6b21e8"/>
-        <stop offset="100%" stop-color="#3b1279"/>
-      </linearGradient>
-      <filter id="hGlow">
-        <feGaussianBlur stdDeviation="4" result="blur"/>
-        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-      </filter>
-    </defs>
-
-    <!-- HEART BACKGROUND -->
-    <path d="M250 368
-             C250 368 112 288 112 193
-             C112 145 146 110 194 110
-             C220 110 240 124 250 140
-             C260 124 280 110 306 110
-             C354 110 388 145 388 193
-             C388 288 250 368 250 368 Z"
-          fill="#110b1e" opacity="0.92"/>
-    <path d="M250 368
-             C250 368 112 288 112 193
-             C112 145 146 110 194 110
-             C220 110 240 124 250 140
-             C260 124 280 110 306 110
-             C354 110 388 145 388 193
-             C388 288 250 368 250 368 Z"
-          fill="none" stroke="#3a1a60" stroke-width="1.5" opacity="0.6"/>
-
-    <!-- Arc detail right -->
-    <path d="M338 134 Q412 194 412 252 Q412 312 356 350"
-          fill="none" stroke="#4c1d95" stroke-width="1.2" opacity="0.45"/>
-    <!-- Tick marks on arc -->
-    <line x1="372" y1="148" x2="380" y2="142" stroke="#6b21e8" stroke-width="1" opacity="0.6"/>
-    <line x1="398" y1="195" x2="407" y2="193" stroke="#6b21e8" stroke-width="1" opacity="0.6"/>
-    <line x1="398" y1="248" x2="406" y2="253" stroke="#6b21e8" stroke-width="1" opacity="0.6"/>
-    <text x="404" y="222" font-size="11" fill="#5b21b6" opacity="0.55" font-family="sans-serif">×</text>
-    <text x="370" y="310" font-size="11" fill="#5b21b6" opacity="0.45" font-family="sans-serif">×</text>
-
-    <!-- PILLARS -->
-    <rect x="208" y="22" width="20" height="268" rx="2" fill="url(#hPillarL)"/>
-    <rect x="183" y="42" width="18" height="240" rx="2" fill="url(#hPillarL)" opacity="0.8"/>
-    <rect x="160" y="118" width="20" height="126" rx="2" fill="#c8c4d8" opacity="0.65"/>
-    <rect x="234" y="12" width="7" height="250" rx="1" fill="none" stroke="#9d5cf6" stroke-width="1" opacity="0.35"/>
-
-    <!-- Dashed line between pillars -->
-    <line x1="200" y1="42" x2="200" y2="290" stroke="#5b21b6" stroke-width="1" stroke-dasharray="3,5" opacity="0.45"/>
-
-    <!-- Stitch marks on left pillar -->
-    <line x1="152" y1="128" x2="163" y2="128" stroke="#7c3aed" stroke-width="2" opacity="0.8"/>
-    <line x1="152" y1="143" x2="163" y2="143" stroke="#7c3aed" stroke-width="2" opacity="0.8"/>
-    <line x1="152" y1="158" x2="163" y2="158" stroke="#7c3aed" stroke-width="2" opacity="0.8"/>
-    <line x1="152" y1="173" x2="163" y2="173" stroke="#7c3aed" stroke-width="2" opacity="0.8"/>
-    <!-- Small patch on pillar -->
-    <rect x="138" y="165" width="30" height="40" rx="2" fill="#140d24" stroke="#5b21b6" stroke-width="1" opacity="0.85"/>
-    <line x1="141" y1="175" x2="165" y2="175" stroke="#7c3aed" stroke-width="0.8" opacity="0.5"/>
-    <line x1="141" y1="182" x2="165" y2="182" stroke="#7c3aed" stroke-width="0.8" opacity="0.5"/>
-    <line x1="141" y1="189" x2="165" y2="189" stroke="#7c3aed" stroke-width="0.8" opacity="0.5"/>
-    <!-- XX marks on main pillar -->
-    <text x="198" y="72" font-size="12" fill="#c0b8d8" opacity="0.55" font-family="sans-serif">×</text>
-    <text x="198" y="90" font-size="12" fill="#c0b8d8" opacity="0.55" font-family="sans-serif">×</text>
-
-    <!-- HERON BIRD -->
-    <!-- Tail feathers sweeping down-left -->
-    <path d="M244 294 Q218 320 180 344 Q198 332 188 350 Q210 335 205 354 Q225 338 222 358 Q242 342 240 325 L244 294Z"
-          fill="url(#hCream)"/>
-    <path d="M244 294 Q224 315 210 334 Q218 320 214 335 Q228 318 238 308Z"
-          fill="#5b21b6" opacity="0.7"/>
-
-    <!-- Body -->
-    <path d="M240 207
-             Q268 195 300 210
-             Q322 225 320 268
-             Q318 308 296 324
-             Q274 336 250 330
-             Q224 322 218 298
-             Q210 274 218 246
-             Q224 220 240 207Z"
-          fill="url(#hCream)"/>
-
-    <!-- Purple chest patch -->
-    <path d="M270 208 Q305 215 318 242 Q322 268 312 288
-             Q300 305 280 308 Q260 306 248 290
-             Q238 268 248 240 Q255 215 270 208Z"
-          fill="#5b21b6" opacity="0.88"/>
-
-    <!-- Cream lower body -->
-    <path d="M226 268 Q244 256 266 268 Q270 294 260 320
-             Q246 336 232 324 Q218 308 222 286Z"
-          fill="url(#hCream)" opacity="0.9"/>
-
-    <!-- Stitch on body (signature red) -->
-    <path d="M275 218 Q280 242 278 266 Q275 290 270 312"
-          fill="none" stroke="#c8364a" stroke-width="1.5" stroke-dasharray="3,4" opacity="0.85"/>
-
-    <!-- Neck -->
-    <path d="M260 120
-             Q286 126 300 158
-             Q310 186 304 214
-             Q296 232 282 234
-             Q268 232 262 216
-             Q256 196 258 165
-             Q260 138 260 120Z"
-          fill="url(#hCream)"/>
-
-    <!-- Purple neck stripe -->
-    <path d="M278 126 Q298 150 300 182 Q300 208 292 226
-             Q284 232 278 222 Q282 200 282 172 Q282 146 278 126Z"
-          fill="#5b21b6" opacity="0.88"/>
-
-    <!-- Head -->
-    <ellipse cx="292" cy="105" rx="38" ry="28" fill="url(#hCream)"/>
-
-    <!-- Purple cap -->
-    <path d="M260 95 Q276 72 312 84 Q320 98 308 108
-             Q295 103 276 100 Q264 100 260 95Z"
-          fill="#5b21b6"/>
-
-    <!-- Crown feathers -->
-    <path d="M262 93 Q236 85 208 90" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linecap="round"/>
-    <path d="M262 98 Q232 92 202 98" fill="none" stroke="#5b21b6" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M262 104 Q234 100 206 106" fill="none" stroke="#4c1d95" stroke-width="1.4" stroke-linecap="round"/>
-
-    <!-- Eye -->
-    <circle cx="308" cy="100" r="7" fill="#0a0614"/>
-    <circle cx="308" cy="100" r="4.5" fill="#050410"/>
-    <circle cx="309.5" cy="98" r="1.8" fill="#fff" opacity="0.95"/>
-    <circle cx="308" cy="100" r="7" fill="none" stroke="#c0b8d0" stroke-width="1" opacity="0.4"/>
-
-    <!-- Beak -->
-    <path d="M322 103 L408 116 L408 121 L322 112Z" fill="#b0b0c4"/>
-    <path d="M322 103 L408 116 L406 110 L322 100Z" fill="#d0d0e0"/>
-    <line x1="322" y1="107" x2="408" y2="118" stroke="#888898" stroke-width="0.8" opacity="0.5"/>
-
-    <!-- WORDMARK -->
-    <text x="250" y="402"
-          font-family="Georgia, 'Times New Roman', serif"
-          font-size="78"
-          font-weight="700"
-          letter-spacing="4"
-          fill="url(#hChrome)"
-          text-anchor="middle"
-          filter="url(#hGlow)">DOMIEN</text>
-
-    <!-- Stitch marks left of D -->
-    <line x1="88" y1="348" x2="88" y2="360" stroke="#6b21e8" stroke-width="2.5" opacity="0.8"/>
-    <line x1="88" y1="365" x2="88" y2="377" stroke="#6b21e8" stroke-width="2.5" opacity="0.8"/>
-    <line x1="88" y1="382" x2="88" y2="394" stroke="#6b21e8" stroke-width="2.5" opacity="0.8"/>
-    <line x1="88" y1="399" x2="88" y2="411" stroke="#6b21e8" stroke-width="2.5" opacity="0.8"/>
-    <!-- Stitch marks right of N -->
-    <line x1="412" y1="348" x2="412" y2="360" stroke="#6b21e8" stroke-width="2.5" opacity="0.8"/>
-    <line x1="412" y1="365" x2="412" y2="377" stroke="#6b21e8" stroke-width="2.5" opacity="0.8"/>
-    <line x1="412" y1="382" x2="412" y2="394" stroke="#6b21e8" stroke-width="2.5" opacity="0.8"/>
-    <!-- Red barb dot -->
-    <circle cx="418" cy="408" r="3.5" fill="#c8364a" opacity="0.9"/>
-
-    <!-- — LUXE — -->
-    <line x1="110" y1="424" x2="182" y2="424" stroke="#7c3aed" stroke-width="1.8"/>
-    <text x="250" y="430"
-          font-family="Georgia, 'Times New Roman', serif"
-          font-size="18"
-          letter-spacing="12"
-          fill="#7c3aed"
-          text-anchor="middle">LUXE</text>
-    <line x1="318" y1="424" x2="392" y2="424" stroke="#7c3aed" stroke-width="1.8"/>
-    <line x1="396" y1="420" x2="401" y2="428" stroke="#9d5cf6" stroke-width="1" opacity="0.7"/>
-    <line x1="402" y1="420" x2="407" y2="428" stroke="#9d5cf6" stroke-width="1" opacity="0.7"/>
-
-    <!-- DIAMOND BADGE -->
-    <line x1="250" y1="440" x2="250" y2="482" stroke="#3a1a60" stroke-width="1.2" stroke-dasharray="3,4"/>
-    <line x1="250" y1="482" x2="198" y2="458" stroke="#5b21b6" stroke-width="1.8"/>
-    <line x1="250" y1="482" x2="302" y2="458" stroke="#5b21b6" stroke-width="1.8"/>
-    <line x1="250" y1="482" x2="250" y2="500" stroke="#4c1d95" stroke-width="1.2" opacity="0.7"/>
-    <text x="250" y="476"
-          font-family="Georgia, 'Times New Roman', serif"
-          font-size="24"
-          font-weight="700"
-          fill="#c0c0d8"
-          text-anchor="middle"
-          letter-spacing="1">DL</text>
-
-    <!-- Rune mark at bottom -->
-    <line x1="245" y1="506" x2="255" y2="506" stroke="#7c3aed" stroke-width="1.8" opacity="0.8"/>
-    <line x1="250" y1="501" x2="250" y2="511" stroke="#7c3aed" stroke-width="1.8" opacity="0.8"/>
-    <line x1="246" y1="502" x2="254" y2="510" stroke="#7c3aed" stroke-width="1.1" opacity="0.5"/>
-    <line x1="254" y1="502" x2="246" y2="510" stroke="#7c3aed" stroke-width="1.1" opacity="0.5"/>
-  </svg>
+  <img src="IMG_2029.PNG" alt="Domien Luxe" class="hero-logo"/>
 
   <div class="cs-label">
     <span class="cs-dot"></span>
@@ -803,6 +598,90 @@
     <div class="barbed-line"></div>
   </div>
 
+</section>
+
+<div class="section-rule"></div>
+
+<!-- LOOKBOOK -->
+<section id="lookbook" style="padding:100px 32px;position:relative;z-index:1;">
+  <p class="pillars-eyebrow">Drop 001</p>
+  <h2 class="pillars-title">The First Collection</h2>
+
+  <!-- Hero campaign — hoodie on you -->
+  <div style="max-width:680px;margin:0 auto 40px;position:relative;border-radius:4px;overflow:hidden;border:1px solid rgba(107,33,232,0.2);">
+    <img src="C4F95620-0A6D-4307-B6FD-1F9B7BF25AF7.png" alt="Domien Luxe Campaign"
+         style="width:100%;height:auto;display:block;"/>
+    <div style="position:absolute;bottom:0;left:0;right:0;padding:28px;
+                background:linear-gradient(to top,rgba(5,5,7,0.95) 0%,transparent 100%);">
+      <div style="font-size:0.55rem;font-weight:700;letter-spacing:0.3em;color:#6b21e8;text-transform:uppercase;margin-bottom:6px;">Campaign · Drop 001</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:#e0e0ee;letter-spacing:0.06em;text-transform:uppercase;">The Heron Hoodie</div>
+      <div style="font-size:0.62rem;color:#444455;letter-spacing:0.12em;text-transform:uppercase;margin-top:4px;">All-Over Print · Limited Run</div>
+    </div>
+  </div>
+
+  <!-- 2-col grid -->
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;max-width:1000px;margin:0 auto;">
+
+    <div style="position:relative;border-radius:4px;overflow:hidden;border:1px solid rgba(107,33,232,0.15);">
+      <img src="91C8702B-1738-4B39-ADB0-B74040841ED6.png" alt="Built In Silence" style="width:100%;height:auto;display:block;"/>
+      <div style="position:absolute;bottom:0;left:0;right:0;padding:18px;background:linear-gradient(to top,rgba(5,5,7,0.95) 0%,transparent 100%);">
+        <div style="font-size:0.5rem;font-weight:700;letter-spacing:0.3em;color:#6b21e8;text-transform:uppercase;margin-bottom:3px;">Concept 001</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:600;color:#e0e0ee;text-transform:uppercase;">"Built In Silence"</div>
+        <div style="font-size:0.58rem;color:#444455;letter-spacing:0.1em;text-transform:uppercase;margin-top:3px;">Oversized Tee · Cream · Front & Back</div>
+      </div>
+    </div>
+
+    <div style="position:relative;border-radius:4px;overflow:hidden;border:1px solid rgba(107,33,232,0.15);">
+      <img src="A8683D06-A4E5-474E-8344-794A9624905B.png" alt="Unbothered" style="width:100%;height:auto;display:block;"/>
+      <div style="position:absolute;bottom:0;left:0;right:0;padding:18px;background:linear-gradient(to top,rgba(5,5,7,0.95) 0%,transparent 100%);">
+        <div style="font-size:0.5rem;font-weight:700;letter-spacing:0.3em;color:#6b21e8;text-transform:uppercase;margin-bottom:3px;">Concept 002</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:600;color:#e0e0ee;text-transform:uppercase;">"Unbothered"</div>
+        <div style="font-size:0.58rem;color:#444455;letter-spacing:0.1em;text-transform:uppercase;margin-top:3px;">Acid Wash Tee · Black · Skull & Flame</div>
+      </div>
+    </div>
+
+    <div style="position:relative;border-radius:4px;overflow:hidden;border:1px solid rgba(107,33,232,0.15);">
+      <img src="ED05CD40-21D7-4033-ACC2-A4542F790208.png" alt="MMXXIV" style="width:100%;height:auto;display:block;"/>
+      <div style="position:absolute;bottom:0;left:0;right:0;padding:18px;background:linear-gradient(to top,rgba(5,5,7,0.95) 0%,transparent 100%);">
+        <div style="font-size:0.5rem;font-weight:700;letter-spacing:0.3em;color:#6b21e8;text-transform:uppercase;margin-bottom:3px;">Concept 003</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:600;color:#e0e0ee;text-transform:uppercase;">"MMXXIV"</div>
+        <div style="font-size:0.58rem;color:#444455;letter-spacing:0.1em;text-transform:uppercase;margin-top:3px;">Oversized Tee · Black · Front & Back</div>
+      </div>
+    </div>
+
+    <div style="position:relative;border-radius:4px;overflow:hidden;border:1px solid rgba(107,33,232,0.15);">
+      <img src="IMG_1926.png" alt="Le Noir Heron" style="width:100%;height:auto;display:block;"/>
+      <div style="position:absolute;bottom:0;left:0;right:0;padding:18px;background:linear-gradient(to top,rgba(5,5,7,0.95) 0%,transparent 100%);">
+        <div style="font-size:0.5rem;font-weight:700;letter-spacing:0.3em;color:#6b21e8;text-transform:uppercase;margin-bottom:3px;">Concept 004</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:600;color:#e0e0ee;text-transform:uppercase;">"Le Noir Heron"</div>
+        <div style="font-size:0.58rem;color:#444455;letter-spacing:0.1em;text-transform:uppercase;margin-top:3px;">Distressed Crop · Cream · Raw Hem</div>
+      </div>
+    </div>
+
+    <!-- Full look spans 2 cols -->
+    <div style="position:relative;border-radius:4px;overflow:hidden;border:1px solid rgba(107,33,232,0.2);grid-column:1/-1;">
+      <img src="IMG_1916.png" alt="Full Look"
+           style="width:100%;height:520px;object-fit:cover;object-position:top center;display:block;"/>
+      <div style="position:absolute;bottom:0;left:0;right:0;padding:24px;background:linear-gradient(to top,rgba(5,5,7,0.95) 0%,transparent 100%);">
+        <div style="font-size:0.5rem;font-weight:700;letter-spacing:0.3em;color:#6b21e8;text-transform:uppercase;margin-bottom:4px;">Full Look · Drop 001</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;color:#e0e0ee;text-transform:uppercase;">"The Complete Set"</div>
+        <div style="font-size:0.6rem;color:#444455;letter-spacing:0.1em;text-transform:uppercase;margin-top:4px;">Heron Tee + Patchwork Cargo · Limited Edition</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Drop CTA -->
+  <div style="text-align:center;margin-top:56px;">
+    <p style="font-size:0.62rem;letter-spacing:0.25em;text-transform:uppercase;color:#333344;margin-bottom:16px;">Drop date to be announced — follow to be first</p>
+    <a href="https://instagram.com/domienluxe" target="_blank"
+       style="display:inline-flex;align-items:center;gap:8px;background:rgba(107,33,232,0.12);
+              border:1px solid rgba(107,33,232,0.4);color:#9d5cf6;padding:14px 28px;
+              border-radius:3px;text-decoration:none;font-size:0.75rem;font-weight:700;
+              letter-spacing:0.1em;text-transform:uppercase;">
+      Follow @domienluxe ↗
+    </a>
+  </div>
 </section>
 
 <div class="section-rule"></div>
